@@ -93,7 +93,7 @@
   <main>
     <section>
       <h1>Locvis Droebi Privacy Policy</h1>
-      <p class="muted">Effective date: May 30, 2026</p>
+      <p class="muted">Effective date: August 20, 2026</p>
       <p>
         This page explains how the Locvis Droebi mobile app processes data.
         The app is designed to provide prayer times, Qibla direction,
@@ -136,6 +136,14 @@
           შეტყობინებების სწორად საჩვენებლად.
         </li>
         <li>
+          <strong>დიაგნოსტიკა და ანალიტიკა (Firebase):</strong>
+          აპი იყენებს Google Firebase Crashlytics-ს ავარიების/შეცდომების
+          ანგარიშებისთვის და Firebase Analytics-ს ძირითადი გამოყენების
+          სტატისტიკისთვის (მაგ.: გვერდების ნახვა და შერჩეული მოვლენები).
+          ეს სერვისები არ გამოიყენება რეკლამისთვის. აპი შეგნებულად არ აგზავნის
+          GPS კოორდინატებს, ელფოსტას ან ტელეფონის ნომერს ანალიტიკის მიზნით.
+        </li>
+        <li>
           <strong>მომხმარებლის მიერ გაგზავნილი უკუკავშირი:</strong> თუ მომხმარებელი
           თვითონ აგზავნის შეტყობინებას/უკუკავშირს, ეს ინფორმაცია გამოიყენება
           მხოლოდ მხარდაჭერისა და პრობლემის გადაწყვეტისთვის.
@@ -148,22 +156,26 @@
         <li>ყიბლას მიმართულების ჩვენება.</li>
         <li>ლოცვის დროებისა და რელიგიური დღეების შეტყობინებების დაგეგმვა.</li>
         <li>მომხმარებლის არჩეული პარამეტრების შენახვა მოწყობილობაზე.</li>
+        <li>აპის სტაბილურობის გაუმჯობესება (Crashlytics) და ხარისხის ანალიზი (Analytics).</li>
         <li>მხარდაჭერა, თუ მომხმარებელი თავად დაგვიკავშირდება.</li>
       </ul>
 
       <h3>4. მონაცემების გაზიარება</h3>
       <p>
         აპმა შეიძლება გამოიყენოს Diyanet-ის ან შესაბამისი proxy/API სერვისები
-        ლოცვის ცხრილების მისაღებად. მოთხოვნა გამოიყენება მხოლოდ აპის
-        ფუნქციონალისთვის. ჩვენ არ ვუზიარებთ მონაცემებს რეკლამისთვის, tracking-ისთვის
+        ლოცვის ცხრილების მისაღებად. ასევე გამოიყენება Google Firebase
+        (Analytics და Crashlytics) დიაგნოსტიკისა და ძირითადი ანალიტიკისთვის.
+        ჩვენ არ ვუზიარებთ მონაცემებს რეკლამისთვის, სარეკლამო tracking-ისთვის
         ან მონაცემების გაყიდვისთვის.
       </p>
 
       <h3>5. შენახვა და უსაფრთხოება</h3>
       <p>
         აპის პარამეტრები და ქეშირებული მონაცემები ძირითადად ინახება თქვენს
-        მოწყობილობაზე. აპის წაშლისას მოწყობილობაზე არსებული ლოკალური მონაცემებიც
-        იშლება. ქსელური კომუნიკაციისას გამოიყენება უსაფრთხო კავშირი, სადაც ეს
+        მოწყობილობაზე. Firebase-ში ინახება დიაგნოსტიკისა და ანალიტიკისთვის
+        საჭირო ტექნიკური მონაცემები Google-ის შენახვის პრაქტიკის შესაბამისად.
+        აპის წაშლისას მოწყობილობაზე არსებული ლოკალური მონაცემებიც იშლება.
+        ქსელური კომუნიკაციისას გამოიყენება უსაფრთხო კავშირი, სადაც ეს
         ხელმისაწვდომია.
       </p>
 
@@ -220,6 +232,14 @@
           may be used to display dates, times, widgets, and notifications correctly.
         </li>
         <li>
+          <strong>Diagnostics and analytics (Firebase):</strong>
+          the app uses Google Firebase Crashlytics for crash/error reports and
+          Firebase Analytics for basic usage statistics (for example screen views
+          and selected events). These services are not used for advertising.
+          The app does not intentionally send GPS coordinates, email addresses,
+          or phone numbers for analytics purposes.
+        </li>
+        <li>
           <strong>User-submitted feedback:</strong> if a user voluntarily contacts
           us or submits feedback, that content is used only for support and issue
           resolution.
@@ -232,20 +252,23 @@
         <li>To show Qibla direction.</li>
         <li>To schedule prayer and religious day notifications.</li>
         <li>To save user-selected preferences locally on the device.</li>
+        <li>To improve app stability (Crashlytics) and quality (Analytics).</li>
         <li>To provide support when the user contacts us.</li>
       </ul>
 
       <h3>4. Data Sharing</h3>
       <p>
         The app may communicate with Diyanet or related proxy/API services to
-        retrieve prayer timetable information. Such requests are used only for app
-        functionality. We do not share personal data for advertising, tracking,
-        data brokerage, or profiling.
+        retrieve prayer timetable information. It also uses Google Firebase
+        (Analytics and Crashlytics) for diagnostics and basic analytics. We do
+        not share personal data for advertising, advertising tracking, data
+        brokerage, or profiling.
       </p>
 
       <h3>5. Retention and Security</h3>
       <p>
         App preferences and cached data are stored primarily on the user’s device.
+        Firebase retains diagnostic/analytics data according to Google’s practices.
         If the app is deleted, local app data is removed from that device. Secure
         network transport is used where applicable.
       </p>
